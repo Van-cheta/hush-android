@@ -39,8 +39,6 @@ Hush 支持 Android 8.0（API 26）或以上。下载 APK 后，将文件传到�
 | --- | --- |
 | `apk/` | 本地调试安装包 `Hush-debug.apk`。 |
 | [`android/`](android) | Android Studio 工程、应用源码、内置合成音源及生成脚本。 |
-| [`design/`](design) | [高保真界面稿](design/hush-ui.html)和[可点击交互原型](design/hush-prototype.html)。 |
-| [`docs/`](docs) | [PRD v2.0](docs/PRD-v2.0.md)、[界面设计](docs/04-UI设计方案.md)、规格、竞品分析和产品路线图。 |
 
 ## 用 Android Studio 开发和打包
 
