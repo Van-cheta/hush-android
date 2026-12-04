@@ -1,0 +1,7 @@
+/.idea/
+/.workbuddy/
+/apk/
+/samples/
+/android/app/src/debug/assets/samples/
+*.jks
+*.keystore

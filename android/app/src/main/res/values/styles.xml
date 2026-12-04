@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">Hush</string>
+    <style name="Theme.Hush" parent="android:style/Theme.Material.NoActionBar">
+        <item name="android:windowBackground">#07080A</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:colorAccent">#EBC292</item>
+    </style>
+</resources>
